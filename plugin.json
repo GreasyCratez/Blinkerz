@@ -1,0 +1,28 @@
+{
+  "name": "Blinkerz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Blnk",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "BLINKERZ",
+  "knobs": [
+    { "parameter": 7, "label": "Pattern" },
+    { "parameter": 8, "label": "Rate" },
+    { "parameter": 2, "label": "Mix" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 6, "label": "Envelope" },
+    { "parameter": 1, "label": "Drive" },
+    { "parameter": 4, "label": "LFO" }
+  ],
+  "file32": "VST/blinkerz-arm32.so",
+  "file64": "VST/blinkerz-arm64.so",
+  "description": "Eight fixed resonant filters switched on and off by animation patterns: choppy rhythms, swells and reversed pulses on drums, pads and keys. Two filter sets (bass or mids), 12 patterns each, free rate or locked to the MPC tempo, sweep LFO, stereo spread and a circuit-bent BENT page.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}

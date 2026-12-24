@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "blinkerz",
+  "kind": "effect",
+  "style": "filter-eq",
+  "family": "Filter",
+  "tags": ["filter", "rhythmic", "tempo-sync", "modulation", "pedal-style", "circuit-bent"],
+  "clap": ["audio-effect", "filter", "stereo"],
+  "vst3": "Fx|Filter"
+}
